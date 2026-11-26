@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AGGIE HEALTH WATER FILTER</title><meta name="description" content="As project lead, I had the privilege of guiding this team from concept to final prototype,"><style>
+:root{--paper:#EDE3CC;--cream:#F6EFDD;--ink:#2B1B14;--ox:#6B2B26;--mus:#D9A23B;--oli:#5F6330;--mut:#6D5A4B;
+  --disp:"Impact","Haettenschweiler","Arial Narrow Bold","Avenir Next Condensed","Roboto Condensed",sans-serif;
+  --serif:"Charter","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{margin:0;color:var(--ink);font-family:var(--serif);font-size:1.05rem;line-height:1.6;-webkit-text-size-adjust:100%}
+main,.mast,.foot{max-width:1060px;margin:0 auto;padding-left:22px;padding-right:22px}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.mono{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:22px;padding-bottom:14px;border-bottom:3px solid var(--ink)}
+.brand{font-family:var(--disp);font-size:1.3rem;letter-spacing:.04em;text-transform:uppercase;text-decoration:none}
+.hero{padding:44px 0 26px}
+.hero h1{margin:6px 0 8px;font-family:var(--disp);font-weight:400;font-size:clamp(4rem,22vw,11rem);line-height:.88;text-transform:uppercase;color:var(--ox)}
+.sub{max-width:44ch;margin:0;font-size:1.2rem}
+.label{margin:36px 0 10px;padding-top:10px;border-top:3px solid var(--ink);font-family:var(--mono);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.idx{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--ink);text-decoration:none}
+.idx:hover .t{color:var(--ox)}
+.idx .no,.idx .t{font-family:var(--disp);font-size:1.6rem;line-height:1.1;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.tile{position:relative;display:flex;flex-direction:column;overflow:hidden;border:2px solid var(--ink);text-decoration:none;transition:transform .12s}
+.tile:hover{transform:translateY(-3px)}
+.c0{background:var(--ox);color:var(--cream)}
+.c1{background:var(--mus);color:var(--ink)}
+.c2{background:var(--oli);color:var(--cream)}
+.c3{background:var(--cream);color:var(--ink)}
+.tile .no{position:absolute;top:10px;left:14px;z-index:2;font-family:var(--disp);font-size:2.2rem;line-height:1}
+.tile .ph{display:grid;place-items:center;aspect-ratio:4/3;overflow:hidden}
+.tile .ph img{display:block;width:100%;height:100%;object-fit:cover}
+.tile .ph.cut img{object-fit:contain;padding:14% 10% 4%}
+.cut img{filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(0 10px 10px rgba(0,0,0,.28))}
+.tile .cap{padding:12px 16px 18px;border-top:2px solid var(--ink)}
+.tile h2{margin:0 0 4px;font-family:var(--disp);font-weight:400;font-size:1.6rem;line-height:1.05;text-transform:uppercase}
+.tile p{margin:0;font-size:.95rem;line-height:1.45}
+.back{margin:22px 0 0}
+.back a{border-bottom:2px solid var(--ink);font-family:var(--mono);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
+.phead{padding:18px 0 8px}
+.bignum{display:block;font-family:var(--disp);font-size:clamp(3rem,14vw,7rem);line-height:.9;color:var(--mus);-webkit-text-stroke:2px var(--ink)}
+.phead h1{margin:4px 0 14px;font-family:var(--disp);font-weight:400;font-size:clamp(2.6rem,10vw,5.4rem);line-height:.95;text-transform:uppercase;color:var(--ox)}
+.lead{max-width:46ch;margin:0 0 22px;font-size:1.3rem;line-height:1.45}
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:0 0 26px;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.spec div{padding:12px 14px 12px 0}
+.spec dt{color:var(--mut);font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
+.spec dd{margin:2px 0 0;font-weight:600}
+.story{max-width:62ch}
+.story p{margin:0 0 1em}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:34px 0 10px}
+.gallery figure{display:grid;place-items:center;margin:0;overflow:hidden;border:2px solid var(--ink)}
+.gallery figure:nth-child(3n+1){grid-column:1/-1}
+.gallery figure img{display:block;width:100%;height:auto}
+.gallery figure.cut img{padding:8%}
+.gallery figure.c0{background:var(--ox)}
+.gallery figure.c1{background:var(--mus)}
+.gallery figure.c2{background:var(--oli)}
+.gallery figure.c3{background:var(--cream)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px;margin-top:56px;padding-top:22px;padding-bottom:40px;border-top:3px solid var(--ink)}
+.foot .big{font-family:var(--disp);font-size:clamp(2.2rem,9vw,4.4rem);line-height:.95;text-transform:uppercase;color:var(--ox)}
+.mail{border-bottom:2px solid var(--ink);font-family:var(--mono);font-size:1rem;text-decoration:none}
+@media(max-width:640px){.gallery{grid-template-columns:1fr}.gallery figure:nth-child(3n+1){grid-column:auto}.idx{grid-template-columns:44px 1fr}.idx .mono{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.tile .ph{position:relative;display:block;aspect-ratio:3/2}
+.tile .ph img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
+.tile .ph.cut img{object-fit:contain;padding:10% 8% 4%}
+.tile .no{top:0;left:0;padding:4px 12px 2px;background:var(--ink);color:var(--cream);font-size:1.5rem}
+.tile p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+.tile .ph.vid::after{content:"\25B6";position:absolute;right:10px;bottom:10px;display:grid;place-items:center;width:34px;height:34px;padding-left:2px;border:2px solid var(--ink);background:var(--cream);color:var(--ink);font-size:.8rem}
+.gallery figure.vid{background:#000}
+.gallery video{display:block;width:100%;height:auto;max-height:80vh;background:#000}
+
+/*pages*/
+.nav{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:flex-end}
+.nav a{padding:6px 0;border-bottom:2px solid transparent;font-family:var(--mono);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
+.nav a:hover,.nav a.on{border-bottom-color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:6px 22px}
+.hero.small{padding:30px 0 4px}
+.hero.small h1{font-size:clamp(3rem,15vw,6.5rem)}
+.skills{margin-top:10px}
+.sk{display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:6px 22px;padding:18px 0;border-top:2px solid var(--ink)}
+.sk h2{margin:2px 0;font-size:.8rem;font-weight:600;letter-spacing:.14em}
+.sk .chips{margin:0}
+.resume{max-width:760px}
+.rs{margin:34px 0 10px;padding-top:10px;border-top:3px solid var(--ink);font-family:var(--mono);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.re{display:flex;justify-content:space-between;gap:16px;margin:16px 0 4px}
+.re b{font-weight:700}
+.resume p{margin:0 0 6px}
+.resume ul{margin:4px 0 12px 18px;padding:0}
+.resume li{margin:0 0 5px}
+.share{margin-top:34px}
+@media(max-width:640px){.sk{grid-template-columns:1fr}.mast{align-items:flex-start;flex-direction:column;gap:10px}.nav{justify-content:flex-start}}
+
+/*resume2*/
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{max-width:100%;padding:6px 12px;border:2px solid var(--ink);background:var(--cream);font-family:var(--mono);font-size:.8rem;line-height:1.25}
+.sk{padding:20px 0}
+.sk .chips{margin:0}
+.resume{max-width:none}
+.rsec{display:grid;grid-template-columns:minmax(0,1fr);margin-top:30px;padding-top:14px;border-top:3px solid var(--ink)}
+.rsec .rs{margin:2px 0 14px;padding:0;border:0;font-family:var(--mono);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.rbody{min-width:0;max-width:760px}
+.rent{padding:16px 0;border-top:1px solid var(--ink)}
+.rent:first-child{padding-top:2px;border-top:0}
+.rent .re{align-items:baseline;margin:0 0 8px}
+.rent .re b{font-size:1.08rem;line-height:1.3}
+.rent .re .mono{flex:none;color:var(--ox);white-space:nowrap;text-align:right}
+.rent p{margin:0 0 6px;line-height:1.55}
+.rent.plain p{font-size:1.12rem}
+.rent ul{margin:8px 0 0;padding:0;list-style:none}
+.rent li{position:relative;margin:0 0 8px;padding-left:20px;line-height:1.55}
+.rent li::before{content:"";position:absolute;left:0;top:.78em;width:9px;height:3px;background:var(--ox)}
+@media(min-width:820px){.rsec{grid-template-columns:190px minmax(0,1fr);column-gap:34px}.rsec .rs{margin:4px 0 0}}
+@media(max-width:640px){.rent .re{flex-direction:column;gap:2px}.rent .re .mono{text-align:left}}
+</style></head><body><header class="mast"><a class="brand" href="index.html">Micah Poe</a><nav class="nav"><a href="index.html">Projects</a><a href="skills.html">Skills</a><a href="resume.html">Resume</a><a href="https://www.linkedin.com/in/micah-poe-422672375/" target="_blank" rel="noopener">LinkedIn</a></nav></header><main><p class="back"><a href="index.html">&larr; All projects</a></p><section class="phead"><span class="bignum">02</span><h1>AGGIE HEALTH WATER FILTER</h1><p class="lead">As project lead, I had the privilege of guiding this team from concept to final prototype,</p></section><dl class="spec"><div><dt>Role</dt><dd>Project Lead</dd></div><div><dt>Tools</dt><dd>Arduino, Solidworks, 3D printing</dd></div></dl><section class="story"><p>A lot bro</p></section><section class="gallery"><figure class="f c0"><img src="photos/1-aggie-health-water-filter/a8d6f313d733.jpg" alt="AGGIE HEALTH WATER FILTER"></figure><figure class="f c1"><img src="photos/1-aggie-health-water-filter/e2d39517db77.jpg" alt="AGGIE HEALTH WATER FILTER"></figure></section></main><footer class="foot"><div><div class="big">Get in touch</div><p class="mono">Electrical engineering student focused on embedded systems and robotics.</p></div><div class="links"><a class="mail" href="mailto:Mmpoe@ncat.edu">Mmpoe@ncat.edu</a><a class="mail" href="https://www.linkedin.com/in/micah-poe-422672375/" target="_blank" rel="noopener">LinkedIn</a></div></footer></body></html>
